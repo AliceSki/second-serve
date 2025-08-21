@@ -1,0 +1,117 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f5fff7;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 3rem;
+  background-color: #e6f5ec;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2d6a4f;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #2d6a4f;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #40916c;
+}
+
+/* Hero Section */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 4rem 3rem;
+  align-items: center;
+  background: linear-gradient(to right, #e6f5ec, #f5fff7);
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  color: #1b4332;
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  color: #2d6a4f;
+  margin-bottom: 2rem;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  background-color: #52b788;
+  color: #fff;
+  border-radius: 2rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.cta-btn:hover {
+  background-color: #40916c;
+}
+
+/* Illustration */
+.hero-illustration img {
+  width: 100%;
+  max-width: 400px;
+  margin-left: auto;
+  display: block;
+}
+
+/* Chatbot Section */
+.chatbot-section {
+  padding: 3rem;
+  display: flex;
+  justify-content: center;
+}
+
+.chatbot-placeholder {
+  width: 100%;
+  max-width: 500px;
+  padding: 2rem;
+  border: 2px dashed #52b788;
+  border-radius: 1rem;
+  text-align: center;
+  background-color: #ffffff;
+  color: #2d6a4f;
+  font-size: 1.1rem;
+}
+
+/* Footer */
+.footer {
+  padding: 1.5rem;
+  text-align: center;
+  background-color: #e6f5ec;
+  color: #2d6a4f;
+  font-size: 0.9rem;
+}
